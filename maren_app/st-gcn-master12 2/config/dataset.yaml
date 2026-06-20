@@ -1,0 +1,42 @@
+work_dir: ./work_dir/my_dataset/ST_GCN
+
+feeder: feeder.feeder.Feeder
+
+train_feeder_args:
+  data_path: train_data.npy
+  label_path: train_label.pkl
+  debug: False
+
+test_feeder_args:
+  data_path: val_data.npy   
+  label_path: val_label.pkl
+
+model: net.st_gcn.Model
+
+model_args:
+  in_channels: 6
+  num_class: 8  
+  dropout: 0.3   
+  edge_importance_weighting: True
+
+  graph_args:
+    layout: mediapipe
+    strategy: spatial
+
+# optimizer
+optimizer: SGD
+
+base_lr: 0.01  
+weight_decay: 0.0005
+nesterov: True
+
+step: [20, 40]   
+
+# training
+device: [0]
+use_gpu: true
+
+batch_size: 32
+test_batch_size: 32
+
+num_epoch: 60

@@ -1,0 +1,28 @@
+﻿**/build/
+.dart_tool/
+.flutter-plugin-dependencies
+.packages
+.pub-cache/
+.pub/
+.vscode/
+.idea/
+__MACOSX/
+.DS_Store
+**/ios/Pods/
+**/ios/.symlinks/
+**/android/.gradle/
+*.npy
+*.pkl
+*.pth
+*.h5
+*.pt
+maren_app/st-gcn-master12 2/output*/
+maren_app/st-gcn-master12 2/keypoint*/
+maren_app/st-gcn-master12 2/work_dir/
+maren_app/flutter_codes/maren_apps/videos/
+maren_app/st-gcn-master12 2/resource/info/*.gif
+maren_app/st-gcn-master12 2/resource/info/*.mp4
+maren_app/the_model_codes/resource/info/*.gif
+maren_app/the_model_codes/resource/info/*.mp4
+maren_app/the_model_codes/output_keypoints/
+maren_app/the_model_codes/keypoints_RL/
