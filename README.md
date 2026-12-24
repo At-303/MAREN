@@ -42,13 +42,6 @@ Many physical therapy patients do not complete their treatment because frequent 
 | Exercise types recognized | 8 |
 | Users tested | 25+ |
 
-## My Role (Atheer Alharbi)
-
-- Developed the app's user interfaces and connected them to the database
-- Selected the model type (ST-GCN)
-- Helped clean the dataset
-- Coordinated task distribution and managed team meetings
-
 ## Team
 
 - Reham Sulaiman Alfaqiri
